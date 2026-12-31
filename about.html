@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c3a29">
+  <meta name="description" content="Learn about SHERLORA — our handmade arts and crafts philosophy, studio values and personal WhatsApp ordering experience.">
+  <meta property="og:title" content="About Us | SHERLORA">
+  <meta property="og:description" content="Handmade With Love. Beautiful Things, Made By Hand.">
+  <meta property="og:type" content="website">
+  <title>About Us | SHERLORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <div id="siteHeader"></div>
+
+  <main id="mainContent">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">About SHERLORA</span>
+        <h1>Creativity That Comes From The Heart</h1>
+        <p>SHERLORA is a handmade arts and crafts brand dedicated to creating thoughtful, warm and distinctive pieces made by hand.</p>
+      </div>
+    </section>
+
+    <div class="stitch-divider" aria-hidden="true"></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="story-grid reveal">
+          <div class="story-media">
+            <img
+              src="assets/images/editorial/atelier-story.svg"
+              alt="Artisan hands tying green silk ribbon around handmade cotton paper gift wrapping"
+              width="1152"
+              height="864"
+              loading="lazy"
+            >
+            <div class="story-caption">Handmade With Love · Every detail finished personally</div>
+          </div>
+          <div class="story-copy">
+            <span class="eyebrow">Our Philosophy</span>
+            <h2>Beautiful Things, Made By Hand</h2>
+            <p>
+              We believe handmade objects carry a warmth that factory-made items simply cannot replicate. Every brush stroke, fold, stitch and ribbon is shaped slowly so that each piece feels personal and lasting.
+            </p>
+            <p>
+              Because every order is handled directly by our studio — not an automated warehouse — you can ask questions, request custom touches and confirm every detail personally over WhatsApp before anything is finalised.
+            </p>
+            <div class="story-cta" style="display:flex;flex-wrap:wrap;gap:0.8rem;">
+              <a href="shop.html" class="btn btn-primary">Explore Shop</a>
+              <a href="contact.html" class="btn btn-outline">Contact Studio</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-surface">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What Guides Us</span>
+          <h2 class="section-title">How We Work</h2>
+        </div>
+        <div class="values-grid reveal">
+          <article class="value-card">
+            <h3>Honest Craft</h3>
+            <p>We photograph each finished piece as it genuinely is and list clear, transparent INR pricing with zero hidden tricks or fake urgency.</p>
+          </article>
+          <article class="value-card">
+            <h3>Small-Batch Focus</h3>
+            <p>Rather than chasing mass volume, we focus on quality, balance and careful presentation so every creation feels worthy of gifting or keeping.</p>
+          </article>
+          <article class="value-card">
+            <h3>Personal Connection</h3>
+            <p>From your first enquiry to packaging your parcel, you speak directly with SHERLORA via WhatsApp (<span data-config-whatsapp>+91 95781 06906</span>) or email.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-forest">
+      <div class="container" style="text-align:center;max-width:650px;">
+        <span class="eyebrow eyebrow--light">Let&rsquo;s Talk</span>
+        <h2 class="section-title" style="color:var(--bg);">Looking for Something Thoughtful?</h2>
+        <p class="section-subtitle" style="margin-bottom:2rem;">
+          Reach out directly on WhatsApp or email to ask about upcoming collections, gifting ideas or custom handmade enquiries.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.85rem;">
+          <a href="#" data-wa-link data-wa-message="Hello SHERLORA! I would love to enquire about a handmade creation." class="btn btn-brass btn-lg">Message on WhatsApp</a>
+          <a href="#" data-mail-link class="btn btn-outline-light btn-lg">Email Studio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      window.Sherlora.ui.initShell("about");
+    });
+  </script>
+</body>
+</html>

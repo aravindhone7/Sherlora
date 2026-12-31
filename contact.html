@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c3a29">
+  <meta name="description" content="Contact SHERLORA on WhatsApp (+91 95781 06906) or email (by.sherlyy@gmail.com) for handmade orders and custom enquiries.">
+  <meta property="og:title" content="Contact | SHERLORA">
+  <meta property="og:description" content="Reach SHERLORA directly on WhatsApp or email.">
+  <meta property="og:type" content="website">
+  <title>Contact | SHERLORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <div id="siteHeader"></div>
+
+  <main id="mainContent">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">Get In Touch</span>
+        <h1>Let&rsquo;s Create Something Beautiful</h1>
+        <p>Reach out directly to SHERLORA for order questions, custom handmade enquiries or gifting assistance.</p>
+      </div>
+    </section>
+
+    <div class="stitch-divider" aria-hidden="true"></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1.1-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9.5 9.2c.2-.4.6-.5 1-.2l1 1c.3.3.3.7 0 1l-.4.4c.5 1 1.4 1.9 2.4 2.4l.4-.4c.3-.3.7-.3 1 0l1 1c.3.4.2.8-.2 1-.9.6-2.1.5-3.4-.2a9.8 9.8 0 0 1-3.1-3.1c-.7-1.3-.8-2.5-.2-3.4z"/></svg>
+              </div>
+              <div>
+                <h3>Official WhatsApp</h3>
+                <p>Fastest way to place orders, ask about availability or discuss custom pieces.</p>
+                <a href="#" class="contact-card-link" data-config-whatsapp>+91 95781 06906</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 7l9 6 9-6"/></svg>
+              </div>
+              <div>
+                <h3>Business Email</h3>
+                <p>Write to us for collaborations, bulk gifting or detailed enquiries.</p>
+                <a href="#" class="contact-card-link" data-config-email>by.sherlyy@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </div>
+              <div>
+                <h3>Studio Hours</h3>
+                <p data-config-hours>Monday – Saturday, 10:00 AM – 7:00 PM IST</p>
+                <span style="font-size:0.82rem;color:var(--ink-muted);">Messages sent outside studio hours receive a reply the next working day.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-panel">
+            <h2>Send a Quick Message</h2>
+            <p class="form-panel-intro">Compose your note below and send it straight to our WhatsApp or email app.</p>
+
+            <form id="contactWaForm" novalidate>
+              <div class="field">
+                <label for="contactName">Your Name <span class="optional">(Optional)</span></label>
+                <input type="text" id="contactName" placeholder="Your name">
+              </div>
+
+              <div class="field">
+                <label for="contactTopic">Topic</label>
+                <select id="contactTopic">
+                  <option value="General Enquiry">General Enquiry</option>
+                  <option value="Product Availability">Product Availability</option>
+                  <option value="Custom Handmade Request">Custom Handmade Request</option>
+                  <option value="Gifting Enquiry">Gifting Enquiry</option>
+                  <option value="Order Follow-Up">Order Follow-Up</option>
+                </select>
+              </div>
+
+              <div class="field" id="contactMsgGroup">
+                <label for="contactMessage">Message <span class="required">*</span></label>
+                <textarea id="contactMessage" rows="4" placeholder="Tell us what you are looking for…"></textarea>
+                <div class="field-error">Please enter a short message (at least 5 characters).</div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+                <button type="submit" class="btn btn-whatsapp" style="flex:1 1 200px;">Send via WhatsApp</button>
+                <a href="#" id="contactSendEmailBtn" class="btn btn-outline" style="flex:1 1 160px;">Send via Email</a>
+              </div>
+              <p class="field-hint" style="margin-top:0.85rem;">
+                Tapping either button opens your WhatsApp or email app with the message ready — please tap Send inside the app.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/pages/contact.js" defer></script>
+</body>
+</html>

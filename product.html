@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c3a29">
+  <meta name="description" content="View handmade product details, exact INR pricing and order directly via SHERLORA WhatsApp.">
+  <meta property="og:title" content="Product Details | SHERLORA">
+  <meta property="og:description" content="Handmade with love by SHERLORA. Direct ordering via WhatsApp.">
+  <meta property="og:type" content="product">
+  <title>Product Details | SHERLORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <div id="siteHeader"></div>
+
+  <main id="mainContent">
+    <section class="section" style="padding-top:2.25rem;">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="shop.html">Shop</a>
+          <span aria-hidden="true">/</span>
+          <span id="productBreadcrumbCurrent" aria-current="page">Product</span>
+        </nav>
+
+        <div id="productDetailMount"></div>
+      </div>
+    </section>
+
+    <section class="section section-surface" id="relatedProductsSection" hidden>
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">You May Also Like</span>
+          <h2 class="section-title">More Handmade Creations</h2>
+        </div>
+        <div class="products-grid" id="relatedProductsMount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/pages/product.js" defer></script>
+</body>
+</html>

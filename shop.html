@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c3a29">
+  <meta name="description" content="Browse all handmade arts, crafts and gifts from SHERLORA. Filter by category and order directly through WhatsApp.">
+  <meta property="og:title" content="Shop All Creations | SHERLORA">
+  <meta property="og:description" content="Explore handmade arts and crafts with exact INR prices and direct WhatsApp ordering.">
+  <meta property="og:type" content="website">
+  <title>Shop | SHERLORA</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;1,300;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+  <div id="siteHeader"></div>
+
+  <main id="mainContent">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow eyebrow--light">All Creations</span>
+        <h1>The Handmade Shop</h1>
+        <p>Every piece listed here is handcrafted individually and available for direct ordering through our official WhatsApp.</p>
+      </div>
+    </section>
+
+    <div class="stitch-divider" aria-hidden="true"></div>
+
+    <section class="section">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-tabs" id="categoryTabs" role="tablist" aria-label="Filter by category"></div>
+          <div class="shop-controls">
+            <label for="shopSearch" class="sr-only">Search products</label>
+            <input type="search" id="shopSearch" class="shop-search" placeholder="Search creations…">
+            <label for="shopSort" class="sr-only">Sort products</label>
+            <select id="shopSort" class="shop-sort">
+              <option value="featured">Featured First</option>
+              <option value="price_asc">Price: Low to High</option>
+              <option value="price_desc">Price: High to Low</option>
+              <option value="name_asc">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shop-count" id="shopCount" aria-live="polite"></div>
+        <div id="shopProductsMount"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteFooter"></div>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/catalogue.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/whatsapp.js" defer></script>
+  <script src="js/components.js" defer></script>
+  <script src="js/pages/shop.js" defer></script>
+</body>
+</html>
